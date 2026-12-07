@@ -62,11 +62,8 @@ function drawPitch(ctx, m, tick) {
   ctx.fillStyle = 'rgba(255,255,220,0.10)';
   ctx.beginPath(); ctx.moveTo(90, 0); ctx.lineTo(300, 0); ctx.lineTo(560, P.y + P.h); ctx.lineTo(240, P.y + P.h); ctx.closePath(); ctx.fill();
   ctx.beginPath(); ctx.moveTo(980, 0); ctx.lineTo(1190, 0); ctx.lineTo(1040, P.y + P.h); ctx.lineTo(720, P.y + P.h); ctx.closePath(); ctx.fill();
-  // Papan iklan.
-  ctx.fillStyle = '#101018';
-  ctx.fillRect(0, P.y - 16, CFG.W, 14);
-  ctx.fillStyle = '#f5d020'; ctx.font = 'bold 10px sans-serif'; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
-  ctx.fillText('DERBI SENJA  •  MAKE.FUN  •  SEPAK BOLA KAMPUNG  •  GARUDA vs ELANG  •  TURNAMEN SENJA', 12, P.y - 9);
+  // (Papan iklan di atas lapangan DIHAPUS — teksnya terpenggal panel HUD di screenshot.
+  //  Langit senja di strip atas dibiarkan bersih.)
 
   // Rumput: strip vertikal.
   for (let i = 0; i < 12; i++) {
