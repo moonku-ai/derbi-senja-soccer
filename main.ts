@@ -1,3 +1,16 @@
+// Derbi Senja — program penyerahan entry (ditulis untuk game ini, mengikuti pola starter kit).
+//
+// Game yang diserahkan: "Derbi Senja", sepak bola jalanan 7 lawan 7 di bawah lampu sorot senja
+// (game/index.html + game/src/*.js, vanilla Canvas 2D tanpa library/CDN), lengkap dengan mode
+// Turnamen Senja (semifinal -> final, braket, adu penalti), 4 tim kampung, 4 formasi, layar
+// susunan pemain ber-atribut, set piece lengkap, pergantian pemain halftime, statistik laga,
+// komentator Bahasa Indonesia, dan SFX synth WebAudio. Empat screenshot gameplay di screenshots/
+// (cover: 1-aksi.jpg). Program ini menyalin game/ dan screenshots/ dari samping file ini ke
+// /output lalu menulis /output/dossier.json dengan buildDossier dari vendor/makefun-game.ts
+// (salinan kit, tidak diubah). Di luar container grader, MAKEFUN_OUTPUT_DIR menggantikan /output:
+//   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+// Deterministik: dua run menulis /output yang byte-identik (diuji sebelum submit).
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
